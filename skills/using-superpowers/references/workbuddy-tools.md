@@ -1,6 +1,6 @@
 # WorkBuddy 工具映射
 
-技能根目录：`C:\Users\lottl\.workbuddy\skills\<技能名>\SKILL.md`。
+技能根目录：`~\.workbuddy\skills\<技能名>\SKILL.md`。
 WorkBuddy 把技能扫描结果缓存在 `~/.workbuddy/.skill-list-cache.json`（`source: userSettings`），新增技能后如果目录里没立刻出现，重开一次工作区或重启 WorkBuddy 即可。
 frontmatter 必填 `name` 与 `description`，另有 `disableModelInvocation` 开关可禁止模型自动调用。
 

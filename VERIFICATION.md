@@ -78,7 +78,7 @@ pwsh tools/build-from-upstream.ps1 -Upstream ./upstream -Out ./rebuild -Force
 
 ## 五、本机遗留问题
 
-`C:\Users\lottl\.codex\skills` 这个目录被安全软件保护，**命令行创建/写入正常，但删除操作被静默忽略**（实测：`Remove-Item`、`cmd del`、`robocopy /MIR` 都无法删除文件，但 `Rename-Item` 可以）。
+`~\.codex\skills` 这个目录被安全软件保护，**命令行创建/写入正常，但删除操作被静默忽略**（实测：`Remove-Item`、`cmd del`、`robocopy /MIR` 都无法删除文件，但 `Rename-Item` 可以）。
 
 后果：早期一次同步脚本的路径计算错误，在每个技能目录下多建了一层同名子目录（如 `brainstorming\brainstorming\`），无法用命令行清理。这些嵌套目录不会被 Codex 当作技能加载（Codex 只扫技能目录顶层），但有洁癖的话，请在资源管理器里手动删除，或整体删掉 `~/.codex/skills` 里那 15 个目录——Codex 官方用户级技能根是 `~/.agents/skills`，删了不影响使用。
 

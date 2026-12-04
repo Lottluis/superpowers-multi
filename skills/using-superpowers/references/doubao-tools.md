@@ -1,6 +1,6 @@
 # 豆包（Doubao 工作模式）工具映射
 
-技能根目录：`C:\Users\lottl\Doubao\skills\<技能名>\SKILL.md`。
+技能根目录：`~\Doubao\skills\<技能名>\SKILL.md`。
 豆包在会话开始时把每个技能的 `name` 与 `description` 注入目录，因此中文描述写得越准，触发越准；没有 SessionStart 钩子，别指望 hooks 自动注入。
 
 ## 工具对照

@@ -1,6 +1,6 @@
 # DSH（DeepSeek Harness）工具映射
 
-技能根目录：`C:\Users\lottl\.dsh\skills`。格式是目录 bundle `<name>/SKILL.md`，也支持平铺的 `<name>.md`；只扫描根目录顶层，不递归。frontmatter 必填 `name` 与 `description`，可选 `whenToUse`、`metadata`、`disable-model-invocation`、`user-invocable`。
+技能根目录：`~\.dsh\skills`。格式是目录 bundle `<name>/SKILL.md`，也支持平铺的 `<name>.md`；只扫描根目录顶层，不递归。frontmatter 必填 `name` 与 `description`，可选 `whenToUse`、`metadata`、`disable-model-invocation`、`user-invocable`。
 该提供方会**监视目录**，新增或改名技能不需要重启，下一轮目录就会更新。
 
 根目录优先级（数字小者优先）：`<项目>\.dsh\skills`(100) → `<项目>\.agents\skills`(200) → 自定义目录(300) → `~/.dsh/skills`(400) → `~/.agents/skills`(500)。
