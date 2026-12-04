@@ -1,8 +1,12 @@
 # Superpowers 中文多工具适配版（非官方）
 
+**中文** | [English](README.en.md)
+
 把 [Superpowers](https://github.com/obra/superpowers)（v7.0.2，MIT）的 15 个开发流程技能，改造成豆包、WorkBuddy、DSH（DeepSeek Harness）、Codex 这些工具能直接加载的中文技能包。
 
 > 非官方衍生版，与上游作者及 Prime Radiant 无关联，详见 [NOTICE.md](NOTICE.md)。
+
+**English summary:** An unofficial Chinese adaptation of [Superpowers](https://github.com/obra/superpowers) 7.0.2 — a set of 15 composable skill files (`SKILL.md`) for AI coding agents, including brainstorming, writing plans, TDD, systematic debugging, subagent-driven development and code review. This fork rewrites the skill descriptions in Chinese for better automatic triggering, strips the `superpowers:` plugin namespace so the skills load as plain folders, and adds tool-mapping references for **Doubao (豆包), WorkBuddy, DSH (DeepSeek Harness) and Codex**. Install with `pwsh tools/install.ps1`; verify the skill format with `tools/verify.ps1` and `tools/verify_yaml.py`. Format checks pass 75/75 across five install locations; runtime loading must be confirmed locally in each app.
 
 ## 为什么需要改
 
